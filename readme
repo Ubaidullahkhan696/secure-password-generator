@@ -1,0 +1,79 @@
+Password Generator Web App :
+
+The Password Generator Web App is a simple and secure web application built using HTML, CSS, and JavaScript. It allows users to generate strong, random passwords based on selected criteria such as uppercase letters, lowercase letters, numbers, symbols, and password length.
+
+#-----------------------------------------------------------------
+
+✨ Features
+
+Generate strong random passwords
+
+Customizable password length (8–20 characters)
+
+Option to include:
+
+Uppercase letters
+
+Lowercase letters
+
+Numbers
+
+Symbols
+
+One-click copy to clipboard
+
+Clean and user-friendly interface
+
+
+#-----------------------------------------------------------------
+
+🛠️ Technologies Used
+
+HTML5 – Structure
+
+CSS3 – Styling and layout
+
+JavaScript (Vanilla) – Random generation logic and DOM manipulation
+
+#-----------------------------------------------------------------
+
+🚀 How It Works
+
+User selects password length and character options
+
+JavaScript builds a character pool based on selections
+
+A random password is generated from the pool
+
+The password can be copied to the clipboard instantly
+
+#-----------------------------------------------------------------
+
+📂 Project Structure
+├── index.html
+├── index.css
+├── index.js
+
+
+#-----------------------------------------------------------------
+
+▶️ Usage
+
+Clone or download the repository
+
+Open index.html in any modern browser
+
+Select options and click Generate
+
+Copy the generated password using the Copy button
+
+
+#-----------------------------------------------------------------
+
+📌 Use Cases
+
+Learning random value generation in JavaScript
+
+Practicing DOM manipulation
+
+Building beginner-friendly security tools

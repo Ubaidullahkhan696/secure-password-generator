@@ -1,0 +1,114 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: antiquewhite;
+}
+
+.container {
+  width: 350px;
+  height: 323px;
+  background-color: white;
+  border-radius: 5px;
+  box-shadow: 0px 0px 16px ;
+}
+
+.mainHeading {
+  background-color: darkblue;
+  width: 100%;
+  text-align: center;
+  color: white;
+  padding: 9px;
+  margin-bottom: 15px;
+  border-top-left-radius: 5px;
+  border-top-right-radius: 5px;
+}
+
+.passwordContainer {
+  width: 98%;
+  display: flex;
+  justify-content: space-evenly;
+  margin-bottom: 15px;
+}
+
+#showPassword {
+  padding: 6px;
+  font-size: medium;
+  border: none;
+  outline: none;
+  font-weight: bold;
+  background-color: transparent;
+}
+
+#copybtn {
+  padding: 0px 11px;
+  border-radius: 7px;
+  border: none;
+  background-color: darkblue;
+  color: white;
+  font-weight: bold;
+}
+
+#copybtn:hover{
+    background-color: darkblue;
+}
+
+.lengthContainer {
+   width: 90%;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 5%;
+    margin-bottom: 15px; 
+
+}
+.lengthContainer label{
+    font-weight: bold;
+}
+
+#length-field{
+    padding: 2px;
+    text-align: center;
+    border-radius: 3px;
+    padding: 0.4px;
+    font-weight: bold;
+    outline: none;
+}
+
+.checkboxes{
+    width: 90%;
+    display: flex;
+    justify-content: space-between;
+    margin-left: 5%;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+.btnGenerating{
+    margin-top: 17px;
+    margin: 0;
+}
+
+#btnForGenerate{
+    width: 100%;
+    padding: 12px;
+    border-bottom-left-radius:5px ;
+    border-bottom-right-radius: 5px;
+    background-color: darkblue;
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    border: none;
+    
+}
+
+
+#btnForGenerate:hover{
+    background-color: rgb(0, 39, 139);
+}
